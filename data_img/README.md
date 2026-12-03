@@ -67,6 +67,7 @@ Auto-generated gallery of every image in this folder, grouped by subfolder. Imag
 - [MaryOliver_writer](#maryoliver-writer) (12)
 - [MaxineKumin_poet](#maxinekumin-poet) (1)
 - [MayaAngelou_writer](#mayaangelou-writer) (2)
+- [MelanieRios_model](#melanierios-model) (4)
 - [MichaelBazzett_poet](#michaelbazzett-poet) (1)
 - [Movies](#movies) (2)
 - [Muhamad al-Wid'ani_poet](#muhamad-al-wid-ani-poet) (1)
@@ -137,7 +138,7 @@ Auto-generated gallery of every image in this folder, grouped by subfolder. Imag
 - [words](#words) (2)
 - [yogabella_model](#yogabella-model) (2)
 
-**Total images: 1119**
+**Total images: 1123**
 
 <a id="loose-images"></a>
 ## Loose images
@@ -1129,6 +1130,15 @@ Auto-generated gallery of every image in this folder, grouped by subfolder. Imag
 
 <img src="MayaAngelou_writer/HImVP_eW0AAvET3.jpg" width="150" alt="HImVP_eW0AAvET3" title="HImVP_eW0AAvET3">
 <img src="MayaAngelou_writer/wonder-by-maya-angelou-poem-v0-ekmujy67uucg1.webp" width="150" alt="wonder-by-maya-angelou-poem-v0-ekmujy67uucg1" title="wonder-by-maya-angelou-poem-v0-ekmujy67uucg1">
+
+
+<a id="melanierios-model"></a>
+## MelanieRios_model
+
+<img src="MelanieRios_model/melanie001.jpg" width="150" alt="melanie001" title="melanie001">
+<img src="MelanieRios_model/melanie002.jpg" width="150" alt="melanie002" title="melanie002">
+<img src="MelanieRios_model/melanie003.jpg" width="150" alt="melanie003" title="melanie003">
+<img src="MelanieRios_model/melanie004.jpg" width="150" alt="melanie004" title="melanie004">
 
 
 <a id="michaelbazzett-poet"></a>
